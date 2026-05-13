@@ -5,6 +5,7 @@ export default class Felhasznalok {
   constructor(lista, szuloElem) {
     this.#lista = lista;
     this.szuloElem = szuloElem;
+    this.megjelenit();
   }
 
   megjelenit() {
