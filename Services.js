@@ -11,6 +11,6 @@ export default class Services {
         //itt érkeznek meg az adatok? Hogy kerülnek az index.js oldlara?
         callback(data);
       })
-      .catch((error) => console.log(error));
+      .catch((error) => console.log(error));//console.log() helyett div-be hiba üzenet
   }
 }
